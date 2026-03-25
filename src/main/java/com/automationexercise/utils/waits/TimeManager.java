@@ -1,7 +1,4 @@
-package com.automationexercise.utils;
-
-import java.time.Instant;
-import java.util.Date;
+package com.automationexercise.utils.waits;
 
 public class TimeManager {
     //screenshots - logs - reports

@@ -1,4 +1,4 @@
-package com.automationexercise.utils;
+package com.automationexercise.utils.waits;
 
 import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.FluentWait;
